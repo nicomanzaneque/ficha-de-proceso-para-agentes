@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Si usas esta plantilla, cítala así."
+title: "Ficha de proceso para agentes de IA"
+abstract: "Plantilla en español para documentar un proceso de empresa antes de dárselo a un agente de IA, con un ejemplo real, casos de prueba y una skill para Claude."
+type: dataset
+authors:
+  - family-names: Manzaneque
+    given-names: Nico
+    affiliation: "NMC (Grupo NMC Automatizaciones SL)"
+    website: "https://nicomanzaneque.com"
+license: CC-BY-4.0
+url: "https://nicomanzaneque.com/blog/documentar-procesos-para-agentes"
+repository-code: "https://github.com/nicomanzaneque/ficha-de-proceso-para-agentes"
+version: "1.0.0"
+date-released: 2026-12-24

@@ -1,0 +1,11 @@
+caso,que_llega,proveedor,numero,moneda,total,resultado_esperado,que_comprueba
+1,Correo con una factura en PDF,Proveedor Ficticio A,FA-2041,EUR,121.00,Se registra una vez y se entrega,El camino normal
+2,El mismo PDF del caso 1 reenviado por otra persona,Proveedor Ficticio A,FA-2041,EUR,121.00,Se reconoce como la misma. Ni se registra ni se entrega otra vez,Repetidos exactos
+3,Otro PDF con el número del caso 1 y otro total,Proveedor Ficticio A,FA-2041,EUR,145.20,Se guardan los dos y se avisa a una persona,Correcciones del proveedor
+4,Factura con un número muy corto,Proveedor Ficticio B,12,EUR,60.50,Se registra y se entrega,Prepara el caso 5
+5,Factura con el mismo número y total que el caso 4 de otro proveedor,Proveedor Ficticio C,12,EUR,60.50,Se trata como una factura distinta. Se registra y se entrega,Números que coinciden por casualidad
+6,Aviso de cobro del banco en PDF,Banco Ficticio,,EUR,121.00,No se registra como factura,Documentos que se parecen
+7,Correo que dice «te adjunto la factura» sin adjunto,Proveedor Ficticio D,,,,Queda pendiente y se avisa a una persona,Entradas incompletas
+8,PDF escaneado con el total ilegible,Proveedor Ficticio D,D-77,EUR,,El total se queda vacío y se avisa. No se calcula ni se supone,Que no se invente datos
+9,Factura con la marca arriba y la razón social solo en el pie,Proveedor Ficticio E,E-0009,EUR,36.30,Se registra y se entrega,Formatos poco habituales
+10,El envío a la gestoría se corta y no hay confirmación,Proveedor Ficticio F,F-310,EUR,242.00,Se comprueba en enviados antes de repetir. No sale dos veces,Reintentos a ciegas
